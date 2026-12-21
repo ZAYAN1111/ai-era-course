@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A practical, beginner-friendly course for programming in the AI era.">
+  <title>Code in the AI Era — A Practical Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+
+  <header class="topbar">
+    <a class="brand" href="#overview" aria-label="Code in the AI Era home">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span>Code in the AI Era</span>
+    </a>
+    <nav class="topnav" aria-label="Primary navigation">
+      <a href="#curriculum">Curriculum</a>
+      <a href="#playbook">AI playbook</a>
+      <a href="#practice">Practice</a>
+      <a href="demo.html">Try demo</a>
+    </nav>
+    <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <aside class="sidebar" id="sidebar" aria-label="Course sections">
+    <div class="sidebar-head">
+      <span>COURSE MAP</span>
+      <strong id="completionText">0% complete</strong>
+    </div>
+    <div class="sidebar-progress"><span id="sidebarProgress"></span></div>
+    <a href="#overview" class="sidebar-link active" data-section="overview"><span>00</span>Start here</a>
+    <a href="#mindset" class="sidebar-link" data-section="mindset"><span>01</span>New mindset</a>
+    <a href="#languages" class="sidebar-link" data-section="languages"><span>02</span>Languages</a>
+    <a href="#foundations" class="sidebar-link" data-section="foundations"><span>03</span>Foundations</a>
+    <a href="#workflow" class="sidebar-link" data-section="workflow"><span>04</span>AI workflow</a>
+    <a href="#prompts" class="sidebar-link" data-section="prompts"><span>05</span>Better prompts</a>
+    <a href="#read-code" class="sidebar-link" data-section="read-code"><span>06</span>Read AI code</a>
+    <a href="#debug" class="sidebar-link" data-section="debug"><span>07</span>Debug</a>
+    <a href="#architecture" class="sidebar-link" data-section="architecture"><span>08</span>Architecture</a>
+    <a href="#security" class="sidebar-link" data-section="security"><span>09</span>Security</a>
+    <a href="#testing" class="sidebar-link" data-section="testing"><span>10</span>Testing</a>
+    <a href="#dos-donts" class="sidebar-link" data-section="dos-donts"><span>11</span>Do's &amp; don'ts</a>
+    <a href="#practice" class="sidebar-link" data-section="practice"><span>12</span>Practice plan</a>
+    <a href="#glossary" class="sidebar-link" data-section="glossary"><span>13</span>Glossary</a>
+  </aside>
+
+  <main>
+    <section class="hero" id="overview">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">A PRACTICAL GUIDE FOR THE AI ERA</p>
+          <h1>Learn to program.<br><em>Not just prompt.</em></h1>
+          <p class="hero-lede">AI can write code—but you still need to understand it, verify it, and make the right decisions. This course teaches you the durable skills that turn AI from a shortcut into a superpower.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#mindset">Start the course <span>↓</span></a>
+            <a class="button ghost" href="demo.html">Try the demo</a>
+          </div>
+          <div class="hero-proof">
+            <div><strong>13</strong><span>focused lessons</span></div>
+            <div><strong>7</strong><span>day practice plan</span></div>
+            <div><strong>0</strong><span>prior experience required</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="code-window">
+            <div class="window-bar"><i></i><i></i><i></i><span>your-next-superpower.js</span></div>
+            <div class="code-lines">
+              <p><b>01</b><span class="purple">const</span> <span class="blue">goal</span> = <span class="green">"build useful things"</span>;</p>
+              <p><b>02</b><span class="purple">const</span> <span class="blue">human</span> = <span class="green">"you"</span>;</p>
+              <p><b>03</b><span class="purple">const</span> <span class="blue">AI</span> = <span class="green">"your pair programmer"</span>;</p>
+              <p><b>04</b></p>
+              <p><b>05</b><span class="purple">function</span> <span class="yellow">build</span>() {</p>
+              <p><b>06</b>&nbsp;&nbsp;<span class="purple">return</span> <span class="blue">human</span>.think() + <span class="blue">AI</span>.accelerate();</p>
+              <p><b>07</b>}</p>
+            </div>
+          </div>
+          <div class="floating-tag tag-one">THINK</div>
+          <div class="floating-tag tag-two">VERIFY</div>
+          <div class="floating-tag tag-three">BUILD</div>
+        </div>
+      </div>
+      <div class="scroll-cue"><span></span> SCROLL TO BEGIN</div>
+    </section>
+
+    <section class="course-intro" id="curriculum">
+      <div class="section-label">THE CURRICULUM</div>
+      <div class="intro-grid">
+        <h2>From “can AI write it?”<br>to <em>“can I own it?”</em></h2>
+        <p>AI changes <strong>how</strong> you code, not <strong>why</strong> you code. You will learn the mental models, workflow, and habits needed to use AI safely and effectively.</p>
+      </div>
+      <div class="outcome-grid">
+        <article><span>01</span><h3>Know what matters</h3><p>Understand which programming fundamentals remain valuable—and which are no longer worth memorizing.</p></article>
+        <article><span>02</span><h3>Work with AI</h3><p>Use a repeatable workflow to plan, generate, inspect, test, and improve code without losing control.</p></article>
+        <article><span>03</span><h3>Build with confidence</h3><p>Read unfamiliar code, debug failures, spot risks, and make sound engineering decisions.</p></article>
+      </div>
+    </section>
+
+    <section class="lesson" id="mindset">
+      <div class="lesson-number">01</div>
+      <div class="lesson-content">
+        <p class="eyebrow">THE NEW MINDSET</p>
+        <h2>You are becoming a <em>software director.</em></h2>
+        <p class="lead">The goal is no longer to type every line yourself. The goal is to decide what should exist, explain it clearly, judge the result, and take responsibility for it.</p>
+        <div class="contrast-card">
+          <div><span>OLD MODEL</span><h3>“I need to know every syntax rule.”</h3><p>Value came from recall and manual typing.</p></div>
+          <div class="highlight"><span>AI-ERA MODEL</span><h3>“I need to understand the system.”</h3><p>Value comes from judgment, decomposition, and verification.</p></div>
+        </div>
+        <div class="key-point"><strong>Core truth</strong><p>AI makes producing code cheap. It makes <em>good decisions</em> more valuable—not less.</p></div>
+        <h3>The 4-part developer loop</h3>
+        <ol class="loop-list">
+          <li><b>1</b><div><strong>Define</strong><span>Turn a vague idea into a concrete behavior.</span></div></li>
+          <li><b>2</b><div><strong>Direct</strong><span>Give AI context, constraints, and a small task.</span></div></li>
+          <li><b>3</b><div><strong>Inspect</strong><span>Read the result. Ask what it assumes and what could fail.</span></div></li>
+          <li><b>4</b><div><strong>Verify</strong><span>Run it, test it, and prove it behaves correctly.</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="lesson tinted" id="languages">
+      <div class="lesson-number">02</div>
+      <div class="lesson-content">
+        <p class="eyebrow">LANGUAGES &amp; LEARNING</p>
+        <h2>Do you still need to learn<br>programming languages?</h2>
+        <p class="lead"><strong>Yes—but not in the old way.</strong> You do not need to memorize every method. You do need enough language knowledge to recognize intent, spot mistakes, and guide AI toward a good solution.</p>
+        <div class="three-column">
+          <article><span class="icon">A</span><h3>Learn concepts first</h3><p>Variables, types, functions, conditions, loops, collections, errors, and async behavior transfer across languages.</p></article>
+          <article><span class="icon">B</span><h3>Learn one language deeply</h3><p>Choose based on your goal. JavaScript/TypeScript for web; Python for data and automation; C# for .NET; Java/Kotlin for Android and enterprise.</p></article>
+          <article><span class="icon">C</span><h3>Use AI to accelerate</h3><p>Ask AI to explain unfamiliar syntax, compare approaches, and generate tiny examples—but always run and alter them yourself.</p></article>
+        </div>
+        <div class="rule-card">
+          <h3>The 70/30 rule</h3>
+          <div class="rule-bar"><span class="rule-a">70% concepts + practice</span><span class="rule-b">30% syntax lookup</span></div>
+          <p>Spend most of your learning time understanding <em>why</em> code works. Use AI for syntax and recall—but never outsource the reasoning.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson" id="foundations">
+      <div class="lesson-number">03</div>
+      <div class="lesson-content">
+        <p class="eyebrow">THE DURABLE FOUNDATIONS</p>
+        <h2>Learn these <em>before</em> chasing frameworks.</h2>
+        <p class="lead">Frameworks change quickly. These concepts remain useful across almost every language and tool.</p>
+        <div class="foundation-list">
+          <article><span>01</span><div><h3>Data &amp; types</h3><p>Numbers, strings, booleans, arrays, objects, nulls. Know what a value can be—and cannot be.</p></div></article>
+          <article><span>02</span><div><h3>Control flow</h3><p>Conditions, loops, functions, scope, and early returns. Trace code from top to bottom.</p></div></article>
+          <article><span>03</span><div><h3>Data structures</h3><p>Lists, maps, queues, trees, and sets. Choose structures based on the operation you need.</p></div></article>
+          <article><span>04</span><div><h3>Algorithms &amp; complexity</h3><p>Search, sort, recursion, and Big O. Know when a solution becomes slow as data grows.</p></div></article>
+          <article><span>05</span><div><h3>Errors &amp; debugging</h3><p>Read stack traces, form hypotheses, isolate variables, and prove the cause.</p></div></article>
+          <article><span>06</span><div><h3>APIs &amp; data flow</h3><p>Requests, responses, JSON, databases, and asynchronous operations.</p></div></article>
+        </div>
+        <div class="exercise-callout">
+          <span>MINI EXERCISE</span>
+          <p>Ask AI to create a small program with a hidden bug. Without asking it to fix the bug, run it, read the error, and explain the cause in your own words.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson dark" id="workflow">
+      <div class="lesson-number">04</div>
+      <div class="lesson-content">
+        <p class="eyebrow">THE AI-ASSISTED WORKFLOW</p>
+        <h2>Never ask AI to “just build it.”<br><em>Work in small loops.</em></h2>
+        <p class="lead">AI works best when the task is explicit, bounded, and testable. Use this six-step loop for every meaningful change.</p>
+        <div class="workflow-steps">
+          <article><b>01</b><h3>Clarify</h3><p>Write the expected behavior, inputs, outputs, and edge cases.</p></article>
+          <article><b>02</b><h3>Plan</h3><p>Ask AI for a short implementation plan—before it writes code.</p></article>
+          <article><b>03</b><h3>Generate</h3><p>Request one small change. Keep the scope easy to review.</p></article>
+          <article><b>04</b><h3>Read</h3><p>Trace the code. Identify assumptions, dependencies, and risks.</p></article>
+          <article><b>05</b><h3>Test</h3><p>Run existing tests plus cases for success, failure, and boundaries.</p></article>
+          <article><b>06</b><h3>Review</h3><p>Check the diff. Ask “What changed?” and “What did not?”</p></article>
+        </div>
+        <div class="prompt-box">
+          <div class="prompt-head"><span>GOOD TASK PROMPT</span><button class="copy-button" data-copy="taskPrompt">Copy prompt</button></div>
+          <p id="taskPrompt">I am building [feature] in [language/framework].<br><br>Goal: [observable behavior]<br>Constraints: [requirements and limits]<br>Current context: [relevant files or data]<br>Do not: [things to avoid]<br><br>First propose a short plan. Do not edit code until I approve the plan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson" id="prompts">
+      <div class="lesson-number">05</div>
+      <div class="lesson-content">
+        <p class="eyebrow">PROMPTING FOR CODE</p>
+        <h2>Good prompts create<br><em>good constraints.</em></h2>
+        <p class="lead">A useful prompt is not a magical sentence. It gives the AI enough context to make a correct decision—and enough constraints to avoid a risky one.</p>
+        <div class="prompt-anatomy">
+          <article><span>1</span><h3>Context</h3><p>What exists? What language, framework, and architecture are in use?</p></article>
+          <article><span>2</span><h3>Goal</h3><p>What observable behavior should change?</p></article>
+          <article><span>3</span><h3>Constraints</h3><p>What compatibility, style, performance, or security rules apply?</p></article>
+          <article><span>4</span><h3>Verification</h3><p>How can success be proven? Which tests or examples should pass?</p></article>
+        </div>
+        <div class="bad-good">
+          <article class="bad"><span>WEAK PROMPT</span><p>“Build me a login system.”</p></article>
+          <article class="good"><span>STRONG PROMPT</span><p>“Create a basic email/password login for this Express app. Use existing auth helpers, hash passwords with bcrypt, return a 401 for invalid credentials, and add tests for valid, invalid, and missing fields. First explain your plan.”</p></article>
+        </div>
+        <div class="tip-card"><strong>Useful follow-up:</strong> “Explain the risky assumptions in your solution, then suggest two tests that would expose them.”</div>
+      </div>
+    </section>
+
+    <section class="lesson tinted" id="read-code">
+      <div class="lesson-number">06</div>
+      <div class="lesson-content">
+        <p class="eyebrow">READING AI-GENERATED CODE</p>
+        <h2>Read code in <em>layers.</em></h2>
+        <p class="lead">Do not start by parsing every line. First understand the shape, then trace the data, then inspect details.</p>
+        <div class="reading-layers">
+          <article><span>1</span><div><h3>Shape</h3><p>What files and functions exist? What is the entry point?</p></div></article>
+          <article><span>2</span><div><h3>Flow</h3><p>What happens first? What data moves from one place to another?</p></div></article>
+          <article><span>3</span><div><h3>Decisions</h3><p>Where are conditions, loops, errors, and external calls?</p></div></article>
+          <article><span>4</span><div><h3>Details</h3><p>Check types, boundaries, naming, and unfamiliar APIs.</p></div></article>
+        </div>
+        <div class="questions-card">
+          <h3>Ask these 6 questions</h3>
+          <ul><li>What is the input?</li><li>What is the output?</li><li>What assumptions does it make?</li><li>What happens when it fails?</li><li>What could change unexpectedly?</li><li>Which parts are not tested?</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson" id="debug">
+      <div class="lesson-number">07</div>
+      <div class="lesson-content">
+        <p class="eyebrow">DEBUGGING WITH AI</p>
+        <h2>AI is good at suggestions.<br><em>You are responsible for the diagnosis.</em></h2>
+        <p class="lead">Do not paste an error and blindly accept the first fix. Turn debugging into a scientific process.</p>
+        <div class="debug-process">
+          <article><b>1</b><h3>Reproduce</h3><p>Make the failure repeatable with exact inputs.</p></article>
+          <article><b>2</b><h3>Observe</h3><p>Capture the error, logs, and relevant state.</p></article>
+          <article><b>3</b><h3>Hypothesize</h3><p>Predict one likely cause and explain why.</p></article>
+          <article><b>4</b><h3>Test</h3><p>Change one variable. Observe the result.</p></article>
+          <article><b>5</b><h3>Fix &amp; prevent</h3><p>Apply the root fix and add a regression test.</p></article>
+        </div>
+        <div class="prompt-box compact">
+          <div class="prompt-head"><span>DEBUG PROMPT</span><button class="copy-button" data-copy="debugPrompt">Copy prompt</button></div>
+          <p id="debugPrompt">The program fails with [error]. Expected: [behavior]. Actual: [behavior]. Relevant code: [snippet]. Environment: [runtime/version].<br><br>Do not propose a fix yet. First list 3 likely causes, rank them, and tell me what evidence would confirm or reject each one.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson dark" id="architecture">
+      <div class="lesson-number">08</div>
+      <div class="lesson-content">
+        <p class="eyebrow">ARCHITECTURE &amp; DESIGN</p>
+        <h2>Build for change,<br><em>not for perfection.</em></h2>
+        <p class="lead">Architecture is the set of decisions that make future change easier—or harder. AI can suggest patterns, but you must understand the trade-offs.</p>
+        <div class="principles">
+          <article><span>01</span><h3>Keep responsibilities clear</h3><p>Each module should have one reason to change.</p></article>
+          <article><span>02</span><h3>Keep boundaries explicit</h3><p>Separate UI, business rules, data access, and external services.</p></article>
+          <article><span>03</span><h3>Prefer simple data flow</h3><p>Make inputs and outputs obvious. Avoid hidden shared state.</p></article>
+          <article><span>04</span><h3>Choose boring tools</h3><p>Use established solutions unless a new one solves a real problem.</p></article>
+        </div>
+        <div class="decision-card">
+          <h3>Before accepting an architecture, ask:</h3>
+          <p>“What problem does this solve? What complexity does it add? What happens when this dependency fails? How would we test it?”</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson" id="security">
+      <div class="lesson-number">09</div>
+      <div class="lesson-content">
+        <p class="eyebrow">SECURITY &amp; PRIVACY</p>
+        <h2>Never paste secrets.<br><em>Never trust generated code.</em></h2>
+        <p class="lead">AI-generated code can contain vulnerabilities, unsafe defaults, and copied assumptions. Treat every suggestion as untrusted until reviewed.</p>
+        <div class="security-grid">
+          <article><span class="danger">✕</span><h3>Never share</h3><ul><li>Passwords and API keys</li><li>Private customer data</li><li>Production database exports</li><li>Internal source you are not authorized to share</li></ul></article>
+          <article><span class="check">✓</span><h3>Always check</h3><ul><li>Input validation</li><li>Authentication &amp; authorization</li><li>Secrets and environment variables</li><li>SQL/command injection risks</li><li>Dependencies and licenses</li></ul></article>
+        </div>
+        <div class="key-point red"><strong>Golden rule</strong><p>Use placeholders in prompts. Replace real values with fake examples, and keep secrets in environment variables or a secret manager.</p></div>
+      </div>
+    </section>
+
+    <section class="lesson tinted" id="testing">
+      <div class="lesson-number">10</div>
+      <div class="lesson-content">
+        <p class="eyebrow">TESTING &amp; VERIFICATION</p>
+        <h2>AI writes code fast.<br><em>Tests make it trustworthy.</em></h2>
+        <p class="lead">The fastest way to become a confident AI-assisted developer is to make behavior explicit and prove it with tests.</p>
+        <div class="test-pyramid">
+          <article class="tier-top"><h3>End-to-end</h3><p>Test a real user journey</p></article>
+          <article class="tier-mid"><h3>Integration</h3><p>Test components working together</p></article>
+          <article class="tier-base"><h3>Unit</h3><p>Test small functions and edge cases</p></article>
+        </div>
+        <div class="test-example">
+          <span>THE TESTING MINDSET</span>
+          <p>For every feature, ask: “What is the happy path? What are the 3 most likely failures? What boundary values could break it?”</p>
+        </div>
+        <div class="exercise-callout"><span>MINI EXERCISE</span><p>Ask AI to write a function, then ask it to generate tests—but do not accept them automatically. Review each test: Does it prove the requirement? Could it pass even when the code is wrong?</p></div>
+      </div>
+    </section>
+
+    <section class="lesson" id="dos-donts">
+      <div class="lesson-number">11</div>
+      <div class="lesson-content">
+        <p class="eyebrow">THE PRACTICAL PLAYBOOK</p>
+        <h2>Do’s &amp; <em>don’t’s</em></h2>
+        <div class="dos-donts-grid">
+          <article><h3><span>DO</span> Use AI to accelerate understanding</h3><ul><li>Ask it to explain code in plain language</li><li>Request tiny examples and analogies</li><li>Compare two approaches and trade-offs</li><li>Generate tests and review them</li><li>Keep tasks small and measurable</li></ul></article>
+          <article><h3><span>DON'T</span> Let AI replace your judgment</h3><ul><li>Paste code without reading it</li><li>Accept a fix without reproducing the bug</li><li>Copy external code without checking its license</li><li>Use production secrets in prompts</li><li>Skip tests because “the code looks right”</li></ul></article>
+        </div>
+        <div class="accordion">
+          <button class="accordion-trigger" aria-expanded="false">What if AI confidently gives wrong code?<span>+</span></button>
+          <div class="accordion-panel"><p>That is normal. Treat confidence as a stylistic signal—not evidence. Check the result against requirements, run tests, and ask for a second explanation or implementation.</p></div>
+          <button class="accordion-trigger" aria-expanded="false">Should I avoid AI when learning?<span>+</span></button>
+          <div class="accordion-panel"><p>No. Avoid passively accepting it. Use AI as an explanation engine and pair programmer, but write and modify code yourself. Struggle is useful when it produces understanding—not frustration.</p></div>
+          <button class="accordion-trigger" aria-expanded="false">How do I know when I am ready to build alone?<span>+</span></button>
+          <div class="accordion-panel"><p>When you can explain the architecture, reproduce bugs, predict edge cases, and verify behavior without AI. You may still use AI—but you no longer depend on it to understand your own system.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson dark practice-section" id="practice">
+      <div class="lesson-number">12</div>
+      <div class="lesson-content">
+        <p class="eyebrow">YOUR 7-DAY PRACTICE PLAN</p>
+        <h2>Learn by <em>building.</em></h2>
+        <p class="lead">Spend 45–60 minutes per day. Use AI, but keep the work yours. Mark lessons complete as you go.</p>
+        <div class="practice-grid">
+          <article data-day="1"><button aria-label="Mark day 1 complete"><span>01</span><i>✓</i></button><h3>Explain &amp; predict</h3><p>Read a small program. Explain it, then predict the output for three inputs.</p></article>
+          <article data-day="2"><button aria-label="Mark day 2 complete"><span>02</span><i>✓</i></button><h3>Build from a spec</h3><p>Write a clear spec for a tiny app. Ask AI to plan it before generating code.</p></article>
+          <article data-day="3"><button aria-label="Mark day 3 complete"><span>03</span><i>✓</i></button><h3>Find the hidden bug</h3><p>Ask AI to create buggy code. Diagnose it without asking for a fix first.</p></article>
+          <article data-day="4"><button aria-label="Mark day 4 complete"><span>04</span><i>✓</i></button><h3>Read a diff</h3><p>Make a change with AI. Review every added and removed line.</p></article>
+          <article data-day="5"><button aria-label="Mark day 5 complete"><span>05</span><i>✓</i></button><h3>Write tests first</h3><p>Define expected behavior and edge cases before implementing the feature.</p></article>
+          <article data-day="6"><button aria-label="Mark day 6 complete"><span>06</span><i>✓</i></button><h3>Refactor safely</h3><p>Improve readability without changing behavior. Run tests before and after.</p></article>
+          <article data-day="7"><button aria-label="Mark day 7 complete"><span>07</span><i>✓</i></button><h3>Ship a small project</h3><p>Build, test, explain, and document a useful project in one language.</p></article>
+        </div>
+        <div class="practice-summary"><span id="practiceCount">0 of 7 days complete</span><button id="resetProgress">Reset progress</button></div>
+      </div>
+    </section>
+
+    <section class="lesson" id="glossary">
+      <div class="lesson-number">13</div>
+      <div class="lesson-content">
+        <p class="eyebrow">QUICK REFERENCE</p>
+        <h2>Words worth <em>knowing.</em></h2>
+        <div class="glossary-grid">
+          <article><h3>API</h3><p>A defined interface that lets programs communicate.</p></article>
+          <article><h3>Bug</h3><p>An error in behavior, not necessarily an error message.</p></article>
+          <article><h3>Dependency</h3><p>Code your project relies on from another package or service.</p></article>
+          <article><h3>Edge case</h3><p>An uncommon input or state that may break normal behavior.</p></article>
+          <article><h3>Refactor</h3><p>Improving code structure without changing behavior.</p></article>
+          <article><h3>Regression</h3><p>A previously working behavior that stops working after a change.</p></article>
+          <article><h3>Repository</h3><p>A project folder tracked by version control, usually Git.</p></article>
+          <article><h3>Runtime</h3><p>The environment that executes your program.</p></article>
+          <article><h3>Stack trace</h3><p>A report showing the call path that led to an error.</p></article>
+          <article><h3>Token</h3><p>A unit of text used by an AI model to process prompts and responses.</p></article>
+          <article><h3>Type</h3><p>A category that defines what values a variable can hold.</p></article>
+          <article><h3>Version control</h3><p>A system that records changes and enables safe collaboration.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="finale">
+      <p class="eyebrow">THE FINAL PRINCIPLE</p>
+      <h2>AI can increase your <em>speed.</em><br>Only understanding increases your <em>capability.</em></h2>
+      <p>Use AI to explore faster, explain harder ideas, and remove repetitive work. Keep the reasoning, verification, and responsibility in your hands.</p>
+      <a class="button primary" href="#overview">Back to top <span>↑</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand"><span class="brand-mark">&lt;/&gt;</span><span>Code in the AI Era</span></div>
+    <p>Learn the fundamentals. Use AI deliberately. Build things that matter.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

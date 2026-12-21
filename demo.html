@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive demo of an AI-assisted programming workflow.">
+  <title>AI Pair Programming Lab — Demo</title>
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span>Code in the AI Era</span></a>
+    <a class="back-link" href="index.html">← Back to course</a>
+  </header>
+
+  <main>
+    <section class="demo-hero">
+      <p class="eyebrow">INTERACTIVE DEMO · 4 MINUTES</p>
+      <h1>Build a tiny app.<br><em>Keep control of the code.</em></h1>
+      <p>Use the AI-era workflow from the course: define the behavior, review a plan, inspect generated code, and verify it with tests.</p>
+    </section>
+
+    <section class="lab" aria-labelledby="labTitle">
+      <div class="lab-head">
+        <div>
+          <span>PROJECT 01</span>
+          <h2 id="labTitle">Task List</h2>
+        </div>
+        <div class="status"><i></i><span id="statusText">Ready to plan</span></div>
+      </div>
+
+      <div class="stepper" aria-label="Demo steps">
+        <button class="step active" data-step="1"><b>01</b><span>Define</span></button>
+        <button class="step" data-step="2"><b>02</b><span>Plan</span></button>
+        <button class="step" data-step="3"><b>03</b><span>Review</span></button>
+        <button class="step" data-step="4"><b>04</b><span>Verify</span></button>
+      </div>
+
+      <div class="workspace">
+        <aside class="brief">
+          <span class="panel-label">THE BRIEF</span>
+          <h3>Build a task list</h3>
+          <p>A small app where a person can add, complete, and remove tasks.</p>
+          <div class="requirement">
+            <span>REQUIREMENTS</span>
+            <ul>
+              <li>Tasks appear immediately</li>
+              <li>Completed tasks are visually marked</li>
+              <li>Empty task names are rejected</li>
+              <li>Data stays in the browser</li>
+            </ul>
+          </div>
+          <div class="constraint">
+            <strong>Constraint</strong>
+            <p>Use plain HTML, CSS, and JavaScript. No framework.</p>
+          </div>
+        </aside>
+
+        <div class="stage">
+          <div class="stage-panel active" data-panel="1">
+            <span class="panel-label">STEP 01 · DEFINE</span>
+            <h3>Turn the brief into a precise prompt.</h3>
+            <p>Good prompts describe observable behavior, constraints, and verification.</p>
+            <div class="prompt-editor">
+              <label for="promptText">Prompt to AI</label>
+              <textarea id="promptText">Create a small task list using plain HTML, CSS, and JavaScript.
+
+Requirements:
+- Add a task with the Add button or Enter key
+- Reject empty task names
+- Mark a task complete by clicking it
+- Remove a task with its delete button
+- Save tasks in localStorage
+
+First explain a short implementation plan. Do not write code yet.</textarea>
+            </div>
+            <button class="action-button" id="createPlan">Create a plan <span>→</span></button>
+          </div>
+
+          <div class="stage-panel" data-panel="2">
+            <span class="panel-label">STEP 02 · PLAN</span>
+            <h3>Review the plan before code exists.</h3>
+            <p>Ask: does this plan cover every requirement? Is anything missing or overcomplicated?</p>
+            <div class="plan-list">
+              <article><b>01</b><div><strong>Structure the interface</strong><p>Create an input, add button, task list, and empty-state message.</p></div></article>
+              <article><b>02</b><div><strong>Model task state</strong><p>Store each task as an object with text and completed fields.</p></div></article>
+              <article><b>03</b><div><strong>Handle interactions</strong><p>Add, toggle, and delete tasks; reject blank input.</p></div></article>
+              <article><b>04</b><div><strong>Persist data</strong><p>Read and write tasks with localStorage.</p></div></article>
+              <article><b>05</b><div><strong>Verify behavior</strong><p>Test the happy path, empty input, completion, deletion, and reload.</p></div></article>
+            </div>
+            <button class="action-button" id="approvePlan">Approve plan <span>→</span></button>
+          </div>
+
+          <div class="stage-panel" data-panel="3">
+            <span class="panel-label">STEP 03 · REVIEW</span>
+            <h3>Read the code in layers.</h3>
+            <p>First understand the shape, then inspect decisions and edge cases.</p>
+            <div class="code-review">
+              <div class="code-head"><span>app.js</span><b>Review mode</b></div>
+              <pre><code><span class="muted">// 1. Load saved tasks</span>
+<span class="keyword">const</span> saved = localStorage.getItem(<span class="string">"tasks"</span>);
+<span class="keyword">let</span> tasks = saved ? JSON.parse(saved) : [];
+
+<span class="muted">// 2. Add a task</span>
+<span class="keyword">function</span> <span class="fn">addTask</span>(text) {
+  <span class="keyword">if</span> (!text.trim()) <span class="keyword">return</span> <span class="error">false</span>;
+  tasks.push({ text: text.trim(), done: <span class="error">false</span> });
+  saveAndRender();
+  <span class="keyword">return</span> <span class="error">true</span>;
+}</code></pre>
+            </div>
+            <div class="review-question">
+              <strong>Spot the assumption</strong>
+              <p>What happens if localStorage contains malformed JSON? The code currently assumes saved data is always valid.</p>
+              <button id="spotIssue">I spotted it</button>
+            </div>
+            <button class="action-button" id="continueReview">Continue to verification <span>→</span></button>
+          </div>
+
+          <div class="stage-panel" data-panel="4">
+            <span class="panel-label">STEP 04 · VERIFY</span>
+            <h3>Prove the behavior.</h3>
+            <p>Run the test checklist. A test passes only when it proves a requirement.</p>
+            <div class="test-checklist">
+              <label><input type="checkbox" data-test="add"><span>✓</span><div><strong>Add a task</strong><p>Task appears after clicking Add</p></div></label>
+              <label><input type="checkbox" data-test="empty"><span>✓</span><div><strong>Reject empty input</strong><p>No task is added for blank text</p></div></label>
+              <label><input type="checkbox" data-test="complete"><span>✓</span><div><strong>Complete a task</strong><p>Task receives a completed style</p></div></label>
+              <label><input type="checkbox" data-test="reload"><span>✓</span><div><strong>Survive reload</strong><p>Saved tasks return after refresh</p></div></label>
+            </div>
+            <button class="action-button" id="runTests">Run selected tests <span>→</span></button>
+            <div class="test-output" id="testOutput" aria-live="polite">No tests run yet.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="demo-outcome">
+      <span>WHAT YOU JUST PRACTICED</span>
+      <h2>Speed comes from <em>structure.</em></h2>
+      <div class="outcome-grid">
+        <article><b>01</b><h3>Define</h3><p>Turn vague ideas into observable behavior.</p></article>
+        <article><b>02</b><h3>Direct</h3><p>Give AI a bounded task and clear constraints.</p></article>
+        <article><b>03</b><h3>Inspect</h3><p>Question assumptions instead of trusting confidence.</p></article>
+        <article><b>04</b><h3>Verify</h3><p>Use tests to prove that the result works.</p></article>
+      </div>
+      <a class="action-button" href="index.html#practice">Continue the 7-day plan <span>→</span></a>
+    </section>
+  </main>
+
+  <script src="demo.js"></script>
+</body>
+</html>
