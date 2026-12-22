@@ -14,6 +14,17 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
+html { scrollbar-width: thin; scrollbar-color: var(--acid) var(--ink); }
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track { background: var(--ink); border-left: 1px solid #3a3a3a; }
+::-webkit-scrollbar-thumb {
+  min-height: 50px;
+  background: linear-gradient(180deg, var(--acid), var(--purple));
+  border: 3px solid var(--ink);
+  border-radius: 20px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--acid); }
+::-webkit-scrollbar-corner { background: var(--ink); }
 body {
   margin: 0;
   color: var(--ink);

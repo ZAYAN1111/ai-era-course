@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare blind vibe coding with senior-programmer-guided AI development.">
+  <title>Vibe Coding vs Guided AI — Interactive Demo</title>
+  <link rel="stylesheet" href="demo2.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span>Code in the AI Era</span></a>
+    <a class="back-link" href="index.html">← Course home</a>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">INTERACTIVE EXPERIMENT · 5 MINUTES</p>
+      <h1>Same AI.<br><em>Two different programmers.</em></h1>
+      <p>Watch how a vague prompt creates a fragile website—and how a programmer-level prompt creates a maintainable one. The difference is not the AI. It is the thinking behind the instruction.</p>
+      <div class="mode-switch" role="group" aria-label="Choose demonstration mode">
+        <button class="mode active" data-mode="bad"><span>01</span> Blind vibe coding</button>
+        <button class="mode" data-mode="good"><span>02</span> Guided programming</button>
+      </div>
+    </section>
+
+    <section class="lab" aria-labelledby="labTitle">
+      <div class="lab-head">
+        <div>
+          <span>LIVE COMPARISON</span>
+          <h2 id="labTitle">Build a landing page</h2>
+        </div>
+        <div class="run-status"><i></i><span id="runStatus">Ready to type</span></div>
+      </div>
+
+      <div class="comparison">
+        <section class="prompt-panel">
+          <div class="panel-head">
+            <span>PROMPT INPUT</span>
+            <b id="promptType">Vague prompt</b>
+          </div>
+
+          <div class="typing-window">
+            <div class="typing-line"><span class="prompt-icon">›</span><span id="typedPrompt"></span><i id="cursor"></i></div>
+          </div>
+
+          <div class="prompt-score">
+            <span id="promptScoreLabel">PROMPT QUALITY</span>
+            <div class="score-track"><span id="promptScore"></span></div>
+            <strong id="promptScoreValue">12%</strong>
+          </div>
+
+          <div class="prompt-anatomy" id="promptAnatomy">
+            <article class="missing"><b>Goal</b><span>Unclear</span></article>
+            <article class="missing"><b>Context</b><span>Missing</span></article>
+            <article class="missing"><b>Constraints</b><span>Missing</span></article>
+            <article class="missing"><b>Verification</b><span>Missing</span></article>
+          </div>
+
+          <button class="run-button" id="runPrompt">Run prompt <span>→</span></button>
+          <button class="reset-button" id="resetDemo">Reset demo</button>
+        </section>
+
+        <section class="ai-panel">
+          <div class="panel-head">
+            <span>AI WORKSPACE</span>
+            <b id="aiState">Waiting</b>
+          </div>
+          <div class="ai-log" id="aiLog" aria-live="polite">
+            <p><i>01</i><span>Waiting for a prompt...</span></p>
+          </div>
+          <div class="code-preview">
+            <div class="preview-head">
+              <span>website-preview.html</span>
+              <div><i></i><i></i><i></i></div>
+            </div>
+            <div class="preview-body" id="previewBody">
+              <div class="preview-placeholder">
+                <span>&lt;/&gt;</span>
+                <p>The generated website appears here.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="result-section" id="resultSection">
+      <div class="result-top">
+        <div>
+          <span class="panel-label">THE RESULT</span>
+          <h2 id="resultTitle">A website that looks finished—but is not owned.</h2>
+        </div>
+        <div class="quality-ring" id="qualityRing"><b>12</b><span>QUALITY</span></div>
+      </div>
+
+      <div class="signals">
+        <article>
+          <span>01</span>
+          <h3>Requirements</h3>
+          <p id="signalRequirements">The prompt never specified what “good” means.</p>
+          <b id="requirementScore">FAIL</b>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Readability</h3>
+          <p id="signalReadability">Generated names and structure are hard to explain.</p>
+          <b id="readabilityScore">WEAK</b>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Edge cases</h3>
+          <p id="signalEdge">No behavior was defined for mobile, errors, or empty states.</p>
+          <b id="edgeScore">MISSING</b>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Maintainability</h3>
+          <p id="signalMaintain">A small change may break unrelated parts.</p>
+          <b id="maintainScore">LOW</b>
+        </article>
+      </div>
+    </section>
+
+    <section class="foundation-section">
+      <div class="foundation-copy">
+        <p class="eyebrow">WHERE FOUNDATIONS COME IN</p>
+        <h2>AI removes typing.<br><em>It cannot remove thinking.</em></h2>
+        <p>Programming foundations become visible exactly when the generated code stops behaving as expected. You use them to recognize the problem, choose a fix, and prove that it works.</p>
+      </div>
+      <div class="foundation-map">
+        <article data-foundation="data">
+          <b>01</b><h3>Data &amp; types</h3><p>Catch mismatched values before they become UI bugs.</p><span>Example: a missing text value crashes the page</span>
+        </article>
+        <article data-foundation="flow">
+          <b>02</b><h3>Control flow</h3><p>Trace what happens first, next, and when a condition fails.</p><span>Example: the button works only on the second click</span>
+        </article>
+        <article data-foundation="errors">
+          <b>03</b><h3>Errors &amp; debugging</h3><p>Turn an error message into a testable hypothesis.</p><span>Example: “Cannot read properties” has a real cause</span>
+        </article>
+        <article data-foundation="structure">
+          <b>04</b><h3>Structure &amp; boundaries</h3><p>Keep HTML, styling, behavior, and data responsibilities separate.</p><span>Example: changing a button should not break storage</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="ceiling-section">
+      <p class="eyebrow">THE REAL CEILING</p>
+      <h2>How far can each approach take you?</h2>
+      <div class="ceiling-grid">
+        <article class="ceiling bad-ceiling">
+          <span>ORDINARY VIBECODING</span>
+          <h3>Fast demo.<br>Fragile system.</h3>
+          <ul>
+            <li>Useful for quick prototypes</li>
+            <li>Works while the happy path is intact</li>
+            <li>Breaks when requirements change</li>
+            <li>Hard to debug without original context</li>
+            <li>Low confidence in security and edge cases</li>
+          </ul>
+          <b>CEILING: “It works on my screen.”</b>
+        </article>
+        <article class="ceiling good-ceiling">
+          <span>INTUITIVE PROGRAMMING + AI</span>
+          <h3>Fast build.<br>Owned system.</h3>
+          <ul>
+            <li>Turns ideas into testable requirements</li>
+            <li>Recognizes risks before code is generated</li>
+            <li>Reads and changes unfamiliar code safely</li>
+            <li>Debugs with evidence and regression tests</li>
+            <li>Knows when to simplify or redesign</li>
+          </ul>
+          <b>CEILING: “I can explain, change, and prove it.”</b>
+        </article>
+      </div>
+    </section>
+
+    <section class="takeaway">
+      <span>THE TAKEAWAY</span>
+      <h2>AI gives you more <em>output.</em><br>Foundations give you more <em>control.</em></h2>
+      <p>Use the guided mode to turn AI from a code generator into a pair programmer. You decide the requirements, inspect the assumptions, and verify the result.</p>
+      <a class="course-link" href="index.html#workflow">Return to the AI workflow →</a>
+    </section>
+  </main>
+
+  <script src="demo2.js"></script>
+</body>
+</html>

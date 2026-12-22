@@ -3,6 +3,17 @@
 :root { --ink:#171717; --paper:#f5f2eb; --acid:#d6ff00; --purple:#8f7cff; --muted:#6f6f6f; --line:#d7d2c8; }
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; }
+html { scrollbar-width:thin; scrollbar-color:var(--acid) var(--ink); }
+::-webkit-scrollbar { width:12px; height:12px; }
+::-webkit-scrollbar-track { background:var(--ink); border-left:1px solid #3a3a3a; }
+::-webkit-scrollbar-thumb {
+  min-height:50px;
+  background:linear-gradient(180deg,var(--acid),var(--purple));
+  border:3px solid var(--ink);
+  border-radius:20px;
+}
+::-webkit-scrollbar-thumb:hover { background:var(--acid); }
+::-webkit-scrollbar-corner { background:var(--ink); }
 body { margin:0; background:var(--paper); color:var(--ink); font-family:Manrope,Arial,sans-serif; line-height:1.6; }
 a { color:inherit; }
 .topbar { height:72px; display:flex; align-items:center; justify-content:space-between; padding:0 4vw; border-bottom:1px solid #d1ccc2; background:rgba(245,242,235,.96); }
